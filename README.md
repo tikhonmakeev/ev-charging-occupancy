@@ -19,10 +19,10 @@
 2. Открываем pull request в `main`. В описании кратко пишем, что получилось и что можно перенести в общую версию.
 3. Когда материалы готовы, собираем один итоговый ноутбук и отчёт в `merged/` отдельным pull request. Личные папки остаются доступны для сверки результатов и вклада.
 
-Например, отчёт Тихона по второму чекпоинту лежит в [`checkpoints/02-eda-baseline/tikhon/`](checkpoints/02-eda-baseline/tikhon/VALIDATION_AND_BASELINE.md).
+Например, ноутбук Тихона по второму чекпоинту лежит в [`checkpoints/02-eda-baseline/tikhon/`](checkpoints/02-eda-baseline/tikhon/).
 
 ## Данные и оценка
 
 Из исходного CSV берём `ChargerType == 0`, удаляем точные дубли и вычисляем длительность в секундах по `StartDay + StartTime` и `EndDay + EndTime`. После исключения неположительных длительностей остаётся 57 866 сессий. Таргет равен 1 при длительности больше 7 200 секунд. [Датасет Figshare](https://figshare.com/articles/dataset/A_dataset_for_multi-faceted_analysis_of_electric_vehicle_charging_transactions/22495141)
 
-Модели сравниваем по ROC-AUC и Brier score на временных сплитах. Сентябрь 2022 — отложенный тест. Границы сплитов, результаты и код расчёта приведены в [отчёте о валидации и бейзлайне](checkpoints/02-eda-baseline/tikhon/VALIDATION_AND_BASELINE.md).
+Модели сравниваем по ROC-AUC и Brier score на временных сплитах. Сентябрь 2022 — отложенный тест. Границы сплитов, результаты и код расчёта приведены в [ноутбуке по валидации и бейзлайну](checkpoints/02-eda-baseline/tikhon/VALIDATION_AND_BASELINE.ipynb).
