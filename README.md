@@ -7,7 +7,7 @@
 | Папка | Материалы |
 | --- | --- |
 | [`01-topic`](checkpoints/01-topic) | Команда, постановка задачи и согласование датасета |
-| [`02-eda-baseline`](checkpoints/02-eda-baseline) | EDA, временная валидация, бейзлайн и эксперимент с аномалиями |
+| [`02-eda-baseline`](checkpoints/02-eda-baseline) | EDA, временная валидация, бейзлайн и эксперимент с аномалиями. [Общая версия](checkpoints/02-eda-baseline/merged/README.md) |
 | [`03-models`](checkpoints/03-models) | Признаки, сравнение моделей и подбор параметров |
 | [`04-final`](checkpoints/04-final) | Финальный ноутбук, тест, интерпретация и материалы к защите |
 
